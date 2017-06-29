@@ -4,42 +4,42 @@ This document describes the summary of discussion(@michaelandrepearce, @satishd 
 
 Mapping of Confluent Schema Metadata viz Subject to Schema Metadata
 
-##### Schema Metadata
+### Schema Metadata
 
-###### name  
-    Subject name from remote registry.   
+#### name  
+Subject name from remote registry.   
 
-###### type  
-    This is always set as "avro" as imported schemas are Avro schemas
+#### type  
+This is always set as "avro" as imported schemas are Avro schemas
 
-###### description       
-    This can be auto generated  
+#### description       
+This can be auto generated  
 
-###### compatibility     
-    Whatever was configured for this subject. These are already mapped like BACKWARD, FORWARD, NONE and FULL/BOTH
+#### compatibility     
+Whatever was configured for this subject. These are already mapped like BACKWARD, FORWARD, NONE and FULL/BOTH
 
-###### group
-    This should be always set as "Kafka"
+#### group
+This should be always set as "Kafka"
 
-###### id              
-    This is auto generated
+#### id              
+This is auto generated
 
-###### evolve
-    This should be set as true as these schemas are always evolving.
+#### evolve
+This should be set as true as these schemas are always evolving.
 
 
-#### Schema Version
+### Schema Version
 
-###### id            
-    integer id for this version of the schema
+#### id            
+integer id for this version of the schema
 
-###### schemaText    
-    Textual representation of the schema 
+#### schemaText    
+Textual representation of the schema 
     
-###### version       
-    Sequence no computed for this version of the schema. Each subject has list of schemas 
-and this number represents the sequence number with in that list.
+##### version       
+Sequence no computed for this version of the schema. Each subject 
+has list of schemas and this number represents the sequence number with in that list.
     
-###### description   
-    This will be auto generated
+#### description   
+This will be auto generated
 
