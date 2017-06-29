@@ -36,7 +36,7 @@ integer id for this version of the schema
 #### schemaText    
 Textual representation of the schema 
     
-##### version       
+#### version       
 Sequence no computed for this version of the schema. Each subject 
 has list of schemas and this number represents the sequence number with in that list.
     
