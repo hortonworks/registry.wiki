@@ -19,7 +19,7 @@ This can be auto generated
 Whatever was configured for this subject. These are already mapped like BACKWARD, FORWARD, NONE and FULL/BOTH
 
 #### group
-This should be always set as "Kafka"
+This should be configurable, but default is set as "Kafka"
 
 #### id              
 This is auto generated
@@ -31,7 +31,7 @@ This should be set as true as these schemas are always evolving.
 ### Schema Version
 
 #### id            
-integer id for this version of the schema
+integer id for this version of the schema, this needs to equal the given imported id.
 
 #### schemaText    
 Textual representation of the schema 
